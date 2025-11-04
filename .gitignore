@@ -1,3 +1,13 @@
 secure
 guilty_pleasures.md
 advert.html
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
